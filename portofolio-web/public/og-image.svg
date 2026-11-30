@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0b1f4b"/>
+  <circle cx="1020" cy="90" r="280" fill="#14336b"/>
+  <circle cx="1020" cy="90" r="190" fill="#8fd0f5" opacity=".18"/>
+  <path d="M0 520c220-100 400-80 610 10v100H0z" fill="#14336b"/>
+  <text x="100" y="250" fill="#8fd0f5" font-family="Arial,sans-serif" font-size="28" font-weight="700" letter-spacing="5">MY DIGITAL PORTFOLIO</text>
+  <text x="96" y="355" fill="#fff" font-family="Arial,sans-serif" font-size="82" font-weight="700">Haitsam Haidar</text>
+  <text x="102" y="415" fill="#d9e8f7" font-family="Arial,sans-serif" font-size="30">Rekayasa Perangkat Lunak · SMK Assalaam Bandung</text>
+</svg>
